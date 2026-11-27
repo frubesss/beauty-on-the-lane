@@ -41,7 +41,7 @@ None. The site is fully static and does not rely on any environment variables.
 │  └─ sync-metadata.py   # Generates JSON-LD, hours line, CSP hashes, llms*.txt and sitemap lastmod
 ├─ images/
 │  ├─ favicon.svg        # Favicon referenced by index.html, site.webmanifest, and 404.html
-│  ├─ logo.svg           # Logo shown in the page header
+│  ├─ logo.svg           # Logo artwork (used in the JSON-LD schema; the header uses a text wordmark)
 │  ├─ share.png          # 1200x630 Open Graph / Twitter share image
 │  ├─ apple-touch-icon.png # 180x180 iOS home-screen icon
 │  └─ icon-512.png       # 512x512 manifest icon and schema logo

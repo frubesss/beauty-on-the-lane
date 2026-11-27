@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-npF2NP5e6sfAKpNmq4qmWQVVkRS+BcIBIp2kk9JfQ/A='; style-src 'sha256-TVX2q66Gt3hnkvVpfNWBrN2A08bPl9wg03RDX0m6Bmc='; img-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self' https://api.web3forms.com; base-uri 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-npF2NP5e6sfAKpNmq4qmWQVVkRS+BcIBIp2kk9JfQ/A='; style-src 'sha256-lzmv8VxIISx5Yuo7gdZVoK6LGoYzQrxq/zSO/0OnD/c='; img-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self' https://api.web3forms.com; base-uri 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Beauty on the Lane | Nails, Massage &amp; Facials in Bromborough</title>
     <meta name="description" content="Independent beauty salon in Bromborough, Wirral: Dermalogica &amp; Elemis facials, massage, gel nails, lashes, waxing &amp; spray tans. Call 0151 343 0877 to book.">
@@ -15,7 +15,6 @@
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" sizes="any">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-    <link rel="preload" as="image" href="images/logo.svg">
     <meta property="og:title" content="Beauty on the Lane | Nails, Massage &amp; Facials in Bromborough">
     <meta property="og:description" content="Dermalogica &amp; Elemis facials, massage, gel nails, lashes, waxing &amp; spray tans at Beauty on the Lane, 8 Allport Lane, Bromborough, Wirral.">
     <meta property="og:type" content="business.business">
@@ -90,19 +89,179 @@
             outline: 2px solid #4a4a4a;
             outline-offset: 2px;
         }
-        .logo {
-            max-width: 300px;
-            height: auto;
+        header {
+            padding: 0;
+        }
+        .topbar {
+            background: #cfcfcf;
+            border-bottom: 1px solid #c0c0c0;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+        .topbar-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.25rem 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0 1.5rem;
+        }
+        .topbar-contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0 1.25rem;
+        }
+        header .topbar a {
+            color: #4a4a4a;
+            text-decoration: none;
+            padding: 0.6rem 0;
+        }
+        header .topbar a:hover,
+        header .topbar a:focus {
+            text-decoration: underline;
+        }
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 3.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+        .header-inner > * {
+            margin: 0;
+        }
+        .wordmark {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.4rem;
+            line-height: 1;
+            text-transform: uppercase;
+        }
+        .wordmark-main {
+            font-size: 2.75rem;
+            letter-spacing: 0.32em;
+            margin-right: -0.32em;
+        }
+        .wordmark-sub {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 0.8rem;
+            letter-spacing: 0.5em;
+        }
+        .wordmark-sub::before,
+        .wordmark-sub::after {
+            content: "";
+            width: 3rem;
+            height: 1px;
+            background: #6a6a6a;
+        }
+        .wordmark-sub::after {
+            margin-left: -0.5em;
+        }
+        .header-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0 2.5rem;
+        }
+        header .header-nav a {
+            margin: 0;
+            padding: 0.75rem 0;
+            font-size: 0.9rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #4a4a4a;
+        }
+        header .header-nav a:hover,
+        header .header-nav a:focus {
+            text-decoration: underline;
+        }
+        .header-rule {
+            width: 100%;
+            max-width: 760px;
+            height: 0;
+            border: 0;
+            border-top: 1px solid #b8b8b8;
         }
         header h1 {
-            font-size: 1.8rem;
+            font-size: 2.6rem;
             font-weight: 300;
-            letter-spacing: 2px;
-            margin: 1rem 0 0.5rem;
+            letter-spacing: 1px;
+            line-height: 1.15;
         }
         .tagline {
-            margin: 0 0 1.5rem;
-            letter-spacing: 1px;
+            max-width: 620px;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #585858;
+        }
+        .header-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .header-actions .cta-button {
+            padding: 0.95rem 2rem;
+            font-size: 0.9rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+        .cta-button.cta-secondary {
+            background: transparent;
+            color: #4a4a4a;
+        }
+        .cta-button.cta-secondary:hover,
+        .cta-button.cta-secondary:focus {
+            background: #4a4a4a;
+            color: #ffffff;
+        }
+        header .hours {
+            max-width: 860px;
+            font-size: 0.9rem;
+            line-height: 1.7;
+            color: #585858;
+        }
+        .header-social {
+            display: flex;
+            gap: 1.5rem;
+        }
+        header .header-social a {
+            margin: 0;
+            padding: 0.5rem 0;
+            font-size: 0.8rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+        @media (max-width: 700px) {
+            .topbar-inner,
+            .topbar-contact {
+                justify-content: center;
+                text-align: center;
+            }
+            .header-inner {
+                padding: 2.25rem 1rem 2.75rem;
+                gap: 1.25rem;
+            }
+            .wordmark-main {
+                font-size: 2.1rem;
+            }
+            .header-nav {
+                gap: 0 1.5rem;
+            }
+            header h1 {
+                font-size: 1.9rem;
+            }
+            .tagline {
+                font-size: 1rem;
+            }
         }
         h1, h2, h3 {
             text-wrap: balance;
@@ -319,34 +478,36 @@
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <header>
-    <img src="images/logo.svg" alt="Beauty on the Lane" class="logo" width="300" height="150">
-    <h1>Beauty Salon in Bromborough, Wirral</h1>
-    <p class="tagline">Dermalogica &amp; Elemis facials, massage, nails, lashes, waxing &amp; spray tans for ladies and gentlemen</p>
-    <p>
-        <a class="cta-button" href="https://gift-cards.phorest.com/salons/beautyonthelane" target="_blank" rel="noopener noreferrer" aria-label="Buy gift vouchers online (opens in a new tab)">Buy Gift Vouchers</a>
-    </p>
-    <address>
-        <p>
-            <a href="https://maps.app.goo.gl/Tuq2adU4kCkPxFYX8" target="_blank" rel="noopener noreferrer">
-                8 Allport Lane, Bromborough, Wirral, CH62 7HP
-            </a>
+    <div class="topbar">
+        <address class="topbar-inner">
+            <a href="https://maps.app.goo.gl/Tuq2adU4kCkPxFYX8" target="_blank" rel="noopener noreferrer">8 Allport Lane, Bromborough, Wirral, CH62 7HP</a>
+            <span class="topbar-contact">
+                <a href="tel:01513430877" aria-label="Call us: 0151 343 0877">0151 343 0877</a>
+                <a href="https://wa.me/447742014037" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp: +44 7742 014037">WhatsApp 07742 014 037</a>
+                <a href="mailto:beautyonthelanewirral@gmail.com">beautyonthelanewirral@gmail.com</a>
+            </span>
+        </address>
+    </div>
+    <div class="header-inner">
+        <p class="wordmark"><span class="wordmark-main">Beauty</span> <span class="wordmark-sub">on the Lane</span></p>
+        <nav class="header-nav" aria-label="Page sections">
+            <a href="#about">About</a>
+            <a href="#treatments">Treatments &amp; Prices</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <hr class="header-rule">
+        <h1>Beauty Salon in Bromborough, Wirral</h1>
+        <p class="tagline">Dermalogica &amp; Elemis facials, massage, nails, lashes, waxing &amp; spray tans for ladies and gentlemen</p>
+        <p class="header-actions">
+            <a class="cta-button" href="https://gift-cards.phorest.com/salons/beautyonthelane" target="_blank" rel="noopener noreferrer" aria-label="Buy gift vouchers online (opens in a new tab)">Buy Gift Vouchers</a>
+            <a class="cta-button cta-secondary" href="#treatments">View Treatments</a>
         </p>
-        <p>
-            <a href="mailto:beautyonthelanewirral@gmail.com">beautyonthelanewirral@gmail.com</a> |
-            <a href="tel:01513430877" aria-label="Call us: 0151 343 0877">0151 343 0877</a> |
-            <a href="https://wa.me/447742014037" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp: +44 7742 014037">07742 014 037</a>
-        </p>
-    </address>
-    <p class="hours">Opening hours: Tuesday, Thursday &amp; Friday 9am–5pm · Wednesday 9am–8pm · Saturday 9am–4pm · Closed Monday &amp; Sunday</p>
-    <nav aria-label="Page sections">
-        <a href="#about">About</a>
-        <a href="#treatments">Treatments &amp; Prices</a>
-        <a href="#contact">Contact</a>
-    </nav>
-    <nav aria-label="Social media">
-        <a href="https://www.facebook.com/beautyonthelanewirral2025/" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href="https://www.instagram.com/beautyonthelanewirral/" target="_blank" rel="noopener noreferrer">Instagram</a>
-    </nav>
+        <p class="hours">Opening hours: Tuesday, Thursday &amp; Friday 9am–5pm · Wednesday 9am–8pm · Saturday 9am–4pm · Closed Monday &amp; Sunday</p>
+        <nav class="header-social" aria-label="Social media">
+            <a href="https://www.facebook.com/beautyonthelanewirral2025/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.instagram.com/beautyonthelanewirral/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+    </div>
 </header>
 <main id="main">
     <article>
