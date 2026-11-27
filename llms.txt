@@ -6,7 +6,7 @@ Beauty on the Lane is a single-page brochure website for the salon at 8 Allport 
 
 ## Pages
 
-- [Home](https://beautyonthelane-wirral.co.uk/): About the salon, full treatment & price list (massage, dermalogica facials, elemis facials, dermaplaning, manicure & pedicure, gel bottle polish, builder gel (biab), spray tan (vita liberata), eye treatments, waxing), and a contact form.
+- [Home](https://beautyonthelane-wirral.co.uk/): About the salon, full treatment & price list (massage, dermalogica facials, elemis facials, dermaplaning facials, manicure & pedicure, gel bottle polish, builder gel (biab), spray tan (vita liberata), eye treatments, waxing), and a contact form.
 
 ## Notes
 
