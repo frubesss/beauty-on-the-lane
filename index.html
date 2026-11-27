@@ -2,15 +2,14 @@
 <html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-npF2NP5e6sfAKpNmq4qmWQVVkRS+BcIBIp2kk9JfQ/A='; style-src 'sha256-lzmv8VxIISx5Yuo7gdZVoK6LGoYzQrxq/zSO/0OnD/c='; img-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self' https://api.web3forms.com; base-uri 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-npF2NP5e6sfAKpNmq4qmWQVVkRS+BcIBIp2kk9JfQ/A='; style-src 'sha256-b6c4fq7p9OLlniy/uPvm7S/bcuaQkN40Bmd8Y/d8Tfc='; img-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self' https://api.web3forms.com; base-uri 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Beauty on the Lane | Nails, Massage &amp; Facials in Bromborough</title>
     <meta name="description" content="Independent beauty salon in Bromborough, Wirral: Dermalogica &amp; Elemis facials, massage, gel nails, lashes, waxing &amp; spray tans. Call 0151 343 0877 to book.">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="theme-color" content="#e8e8e8" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#2b2b2b" media="(prefers-color-scheme: dark)">
-    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#e8e8e8">
+    <meta name="color-scheme" content="light">
     <link rel="canonical" href="https://beautyonthelane-wirral.co.uk/">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" sizes="any">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -67,6 +66,56 @@
         }
         footer {
             font-size: 0.95rem;
+            padding: 0;
+            border-top: 1px solid #c0c0c0;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+        .footer-inner > * {
+            margin: 0;
+        }
+        .wordmark-small .wordmark-main {
+            font-size: 1.9rem;
+        }
+        .wordmark-small .wordmark-sub {
+            font-size: 0.7rem;
+        }
+        .footer-strap {
+            font-size: 0.9rem;
+            color: #585858;
+        }
+        .footer-address {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .footer-contact {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0 1.5rem;
+        }
+        footer address a {
+            padding: 0.6rem 0.25rem;
+        }
+        footer .hours {
+            max-width: 860px;
+            font-size: 0.9rem;
+            line-height: 1.7;
+            color: #585858;
+        }
+        .footer-copy {
+            color: #585858;
+        }
+        .mobile-only {
+            display: none;
         }
         address {
             font-style: normal;
@@ -170,7 +219,7 @@
             justify-content: center;
             gap: 0 2.5rem;
         }
-        header .header-nav a {
+        .header-nav a {
             margin: 0;
             padding: 0.75rem 0;
             font-size: 0.9rem;
@@ -179,8 +228,8 @@
             text-decoration: none;
             color: #4a4a4a;
         }
-        header .header-nav a:hover,
-        header .header-nav a:focus {
+        .header-nav a:hover,
+        .header-nav a:focus {
             text-decoration: underline;
         }
         .header-rule {
@@ -233,7 +282,7 @@
             display: flex;
             gap: 1.5rem;
         }
-        header .header-social a {
+        .header-social a {
             margin: 0;
             padding: 0.5rem 0;
             font-size: 0.8rem;
@@ -245,6 +294,20 @@
             .topbar-contact {
                 justify-content: center;
                 text-align: center;
+            }
+            .topbar-address,
+            .topbar-email,
+            .desktop-only {
+                display: none;
+            }
+            .mobile-only {
+                display: inline;
+            }
+            .topbar-contact {
+                gap: 0 2rem;
+            }
+            header .topbar a {
+                padding: 0.8rem 0;
             }
             .header-inner {
                 padding: 2.25rem 1rem 2.75rem;
@@ -480,11 +543,11 @@
 <header>
     <div class="topbar">
         <address class="topbar-inner">
-            <a href="https://maps.app.goo.gl/Tuq2adU4kCkPxFYX8" target="_blank" rel="noopener noreferrer">8 Allport Lane, Bromborough, Wirral, CH62 7HP</a>
+            <a class="topbar-address" href="https://maps.app.goo.gl/Tuq2adU4kCkPxFYX8" target="_blank" rel="noopener noreferrer">8 Allport Lane, Bromborough, Wirral, CH62 7HP</a>
             <span class="topbar-contact">
-                <a href="tel:01513430877" aria-label="Call us: 0151 343 0877">0151 343 0877</a>
-                <a href="https://wa.me/447742014037" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp: +44 7742 014037">WhatsApp 07742 014 037</a>
-                <a href="mailto:beautyonthelanewirral@gmail.com">beautyonthelanewirral@gmail.com</a>
+                <a href="tel:01513430877" aria-label="Call us: 0151 343 0877"><span class="mobile-only">Call </span>0151 343 0877</a>
+                <a href="https://wa.me/447742014037" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp: +44 7742 014037">WhatsApp<span class="desktop-only"> 07742 014 037</span></a>
+                <a class="topbar-email" href="mailto:beautyonthelanewirral@gmail.com">beautyonthelanewirral@gmail.com</a>
             </span>
         </address>
     </div>
@@ -679,27 +742,37 @@
                 <label for="email">Email</label>
                 <input id="email" type="email" name="email" autocomplete="email" inputmode="email" required>
                 <label for="message">Message</label>
-                <textarea id="message" name="message" rows="4" autocomplete="off"></textarea>
+                <textarea id="message" name="message" rows="4" autocomplete="off" required></textarea>
                 <button type="submit">Send Message</button>
             </form>
         </section>
     </article>
 </main>
 <footer>
-    <p><strong>Beauty on the Lane Wirral</strong> – Beauty Salon in Bromborough</p>
-    <address>
-        <p>8 Allport Lane, Bromborough, Wirral, CH62 7HP</p>
-        <p>
-            <a href="tel:01513430877">0151 343 0877</a> |
-            <a href="mailto:beautyonthelanewirral@gmail.com">beautyonthelanewirral@gmail.com</a>
-        </p>
-    </address>
-    <p class="hours">Opening hours: Tuesday, Thursday &amp; Friday 9am–5pm · Wednesday 9am–8pm · Saturday 9am–4pm · Closed Monday &amp; Sunday</p>
-    <nav aria-label="Footer social media">
-        <a href="https://www.facebook.com/beautyonthelanewirral2025/" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href="https://www.instagram.com/beautyonthelanewirral/" target="_blank" rel="noopener noreferrer">Instagram</a>
-    </nav>
-    <p><small>&copy; 2026 Beauty on the Lane</small></p>
+    <div class="footer-inner">
+        <p class="wordmark wordmark-small"><span class="wordmark-main">Beauty</span> <span class="wordmark-sub">on the Lane</span></p>
+        <p class="footer-strap">Beauty on the Lane Wirral – Beauty Salon in Bromborough</p>
+        <nav class="header-nav" aria-label="Footer page sections">
+            <a href="#about">About</a>
+            <a href="#treatments">Treatments &amp; Prices</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <hr class="header-rule">
+        <address class="footer-address">
+            <a href="https://maps.app.goo.gl/Tuq2adU4kCkPxFYX8" target="_blank" rel="noopener noreferrer">8 Allport Lane, Bromborough, Wirral, CH62 7HP</a>
+            <span class="footer-contact">
+                <a href="tel:01513430877" aria-label="Call us: 0151 343 0877">0151 343 0877</a>
+                <a href="https://wa.me/447742014037" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp: +44 7742 014037">WhatsApp 07742 014 037</a>
+                <a href="mailto:beautyonthelanewirral@gmail.com">beautyonthelanewirral@gmail.com</a>
+            </span>
+        </address>
+        <p class="hours">Opening hours: Tuesday, Thursday &amp; Friday 9am–5pm · Wednesday 9am–8pm · Saturday 9am–4pm · Closed Monday &amp; Sunday</p>
+        <nav class="header-social" aria-label="Footer social media">
+            <a href="https://www.facebook.com/beautyonthelanewirral2025/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.instagram.com/beautyonthelanewirral/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+        <p class="footer-copy"><small>&copy; 2026 Beauty on the Lane</small></p>
+    </div>
 </footer>
 </body>
 </html>
